@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Launching Soon | NexaSecure.Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="coming-soon-main">
+
+    <div class="container">
+        <div class="reveal active">
+            <h2 style="color: var(--primary); font-size: 1rem; margin-bottom: 20px;">ACCESS DENIED: PENDING</h2>
+            <h1 style="margin-bottom: 20px;">NexaSecure Pro <br> <span style="color: var(--primary);">is Coming Soon</span></h1>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 3rem;">
+                Sistem pertahanan siber generasi terbaru sedang dalam tahap inisialisasi akhir. Jadilah yang pertama untuk merasakan keamanan tanpa batas.
+            </p>
+
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <input type="email" placeholder="Email Address..." style="padding: 1rem 2rem; border-radius: 8px; border: 1px solid var(--primary); background: rgba(0,240,255,0.05); color: #fff; outline:none; width: 300px;">
+                <button class="btn btn-primary" onclick="alert('Email tersimpan! Kami akan memberitahu Anda saat peluncuran.')">Ingatkan Saya</button>
+            </div>
+
+            <div style="margin-top: 4rem;">
+                <a href="index.html" class="btn btn-outline">Kembali ke Beranda</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+        // Minimal Three.js for Coming Soon to maintain performance
+        document.addEventListener('DOMContentLoaded', () => {
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+            const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            document.body.appendChild(renderer.domElement);
+            renderer.domElement.style.position = 'fixed';
+            renderer.domElement.style.top = '0';
+            renderer.domElement.style.left = '0';
+            renderer.domElement.style.zIndex = '-1';
+
+            const geom = new THREE.TorusKnotGeometry(10, 3, 100, 16);
+            const mat = new THREE.MeshBasicMaterial({ color: 0x00f0ff, wireframe: true, transparent: true, opacity: 0.1 });
+            const knot = new THREE.Mesh(geom, mat);
+            scene.add(knot);
+
+            camera.position.z = 20;
+
+            function anim() {
+                requestAnimationFrame(anim);
+                knot.rotation.y += 0.005;
+                knot.rotation.x += 0.002;
+                renderer.render(scene, camera);
+            }
+            anim();
+
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+        });
+    </script>
+</body>
+</html>

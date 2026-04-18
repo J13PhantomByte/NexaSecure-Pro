@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="description" content="NexaSecure Pro - Pertahanan Digital Futuristik dengan AI Terkini.">
+    <title>NexaSecure Pro | V2 Pro Revision</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+
+<body>
+
+    <!-- Professional Navigation -->
+    <nav>
+        <div class="container nav-inner">
+            <div class="logo">NEXASECURE.PRO</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Mulai</a></li>
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#video">Demo</a></li>
+                <li><a href="#game">Simulasi</a></li>
+                <li><button class="btn btn-primary" onclick="location.href='coming-soon.html'">Dapatkan Akses</button>
+                </li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text reveal">
+                <h2 style="color: var(--primary); font-size: 1rem; margin-bottom: 20px;">SYSTEM STATUS: ONLINE</h2>
+                <h1>Lindungi <span style="color: var(--primary);">Data</span> Tanpa Batas.</h1>
+                <p style="color: var(--text-muted); margin: 2rem 0; font-size: 1.1rem; max-width: 500px;">
+                    Integrasi kecerdasan buatan untuk pertahanan siber yang lebih pintar, lebih cepat, dan tak
+                    tertembus.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Lihat Solusi</button>
+                    <button class="btn btn-outline" onclick="location.href='coming-soon.html'">Mulai Gratis</button>
+                </div>
+            </div>
+            <div class="hero-canvas-container">
+                <canvas id="three-canvas"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="reveal">Teknologi <span style="color: var(--primary);">Terdepan</span></h2>
+                <p class="reveal" style="color: var(--text-muted); margin-top: 1rem;">Otomatisasi pengamanan data di
+                    level enterprise.</p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card reveal" data-tilt>
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">AI Malware Shield</h3>
+                    <p style="color: var(--text-muted);">Mendeteksi ancaman siber sebelum mereka sempat menginfeksi
+                        jaringan utama Anda.</p>
+                </div>
+                <div class="feature-card reveal" data-tilt>
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Protocol Ghost</h3>
+                    <p style="color: var(--text-muted);">Enkripsi data berlapis yang membuat jejak digital Anda menjadi
+                        tidak terlihat.</p>
+                </div>
+                <div class="feature-card reveal" data-tilt>
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Zero Trust Edge</h3>
+                    <p style="color: var(--text-muted);">Akses data yang divalidasi secara berkelanjutan untuk setiap
+                        koneksi yang masuk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <div class="video-container">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/Watch Dogs 2 - ctOS Introduction Scene.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gaming Lab (ZType Revision) -->
+    <section id="game" class="game-section">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="reveal">Threat <span style="color: var(--primary);">Typing Lab</span></h2>
+                <p class="reveal" style="color: var(--text-muted); margin-top: 1rem;">Ketik kata-kata hacking yang
+                    muncul untuk menghancurkan ancaman sistem.</p>
+            </div>
+
+            <div class="game-box">
+                <div class="game-score-board">
+                    LEVEL: <span id="game-level">1</span> | SCORE: <span id="game-score">0</span>
+                </div>
+
+                <div id="game-overlay" class="game-overlay">
+                    <h1 style="color: var(--primary); margin-bottom: 1rem;">LAB READY</h1>
+                    <p class="game-desc">
+                        Hancurkan virus dengan mengetikkan nama mereka!
+                    </p>
+                    <button class="btn btn-primary" id="start-game-btn">INITIALIZE SIMULATION</button>
+                </div>
+
+                <div class="game-input-container">
+                    <input type="text" id="game-input" placeholder="Type here..." autocomplete="off">
+                </div>
+
+                <canvas id="game-canvas"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="padding: 4rem 1rem; border-top: 1px solid rgba(0, 240, 255, 0.1);">
+        <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
+            <div>
+                <div class="logo">NEXASECURE.PRO</div>
+                <p style="color: var(--text-muted); margin-top: 1rem;">Keamanan data kelas dunia untuk tim modern.</p>
+            </div>
+            <div style="display: flex; gap: 4rem;">
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Hukum</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Kebijakan Privasi</p>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Syarat & Ketentuan</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1rem;">Social</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Twitter / X</p>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">LinkedIn</p>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 4rem; color: var(--text-muted); font-size: 0.8rem;">
+            © 2026 NEXASECURE PRO. ALL SYSTEMS SECURE.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
