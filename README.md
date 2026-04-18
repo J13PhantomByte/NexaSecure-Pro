@@ -88,13 +88,13 @@ di browser (Chrome recommended)
 
 ## 🌐 Live Preview
 
-*(Optional — isi kalau sudah di deploy)*
+https://j13phantombyte.github.io/NexaSecure-Pro/
 
 ---
 
 ## 📸 Preview
 
-*(Tambahkan screenshot di sini nanti)*
+![screenshot|600](https://github.com/J13PhantomByte/NexaSecure-Pro/blob/juan/assets/ss.png)
 
 ---
 
